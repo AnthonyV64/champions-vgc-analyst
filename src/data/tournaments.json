@@ -8029,6 +8029,939 @@
     "tier": "featured"
   },
   {
+    "id": "6af9f938b2fccaf0272d3610",
+    "name": "Maddo's Cup #14 | 100€ for the Winner | Reg M-D",
+    "date": "2026-12-12",
+    "players": 282,
+    "tier": "featured",
+    "top8": [
+      {
+        "place": 1,
+        "player": "AdityaKS",
+        "record": "13-1",
+        "team": [
+          {
+            "name": "Regidrago",
+            "item": "Life Orb",
+            "ability": "Dragon's Maw",
+            "nature": "Timid",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Dragon Energy",
+              "Draco Meteor",
+              "Earth Power",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Indeedee-F",
+            "item": "Sitrus Berry",
+            "ability": "Psychic Surge",
+            "nature": "Relaxed",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Psychic",
+              "Helping Hand",
+              "Follow Me",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Gardevoir",
+            "item": "Gardevoirite",
+            "ability": "Synchronize",
+            "nature": "Timid",
+            "evs": {
+              "hp": 26,
+              "def": 13,
+              "spa": 22,
+              "spe": 13,
+              "spd": 4
+            },
+            "evsStr": "26 HP / 13 Def / 22 SpA / 4 SpD / 13 Spe",
+            "moves": [
+              "Hyper Voice",
+              "Expanding Force",
+              "Calm Mind",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Talonflame",
+            "item": "Expert Belt",
+            "ability": "Gale Wings",
+            "nature": "Timid",
+            "evs": {
+              "hp": 7,
+              "spa": 21,
+              "spe": 29,
+              "atk": 30,
+              "spd": 2,
+              "def": 3
+            },
+            "evsStr": "7 HP / 30 Atk / 3 Def / 21 SpA / 2 SpD / 29 Spe",
+            "moves": [
+              "Dual Wingbeat",
+              "Flare Blitz",
+              "Tailwind",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Terrakion",
+            "item": "Focus Sash",
+            "ability": "Justified",
+            "nature": "Adamant",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Close Combat",
+              "Rock Slide",
+              "High Horsepower",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Gengar",
+            "item": "Gengarite",
+            "ability": "Cursed Body",
+            "nature": "Modest",
+            "evs": {
+              "hp": 23,
+              "def": 11,
+              "spa": 12,
+              "spd": 5,
+              "spe": 24
+            },
+            "evsStr": "23 HP / 11 Def / 12 SpA / 5 SpD / 24 Spe",
+            "moves": [
+              "Sludge Bomb",
+              "Shadow Ball",
+              "Focus Blast",
+              "Protect"
+            ]
+          }
+        ]
+      },
+      {
+        "place": 2,
+        "player": "Paghy",
+        "record": "11-3",
+        "team": [
+          {
+            "name": "Floette-Eternal",
+            "item": "Floettite",
+            "ability": "Flower Veil",
+            "nature": "Modest",
+            "evs": {
+              "hp": 20,
+              "def": 13,
+              "spa": 18,
+              "spe": 21,
+              "spd": 1
+            },
+            "evsStr": "20 HP / 13 Def / 18 SpA / 1 SpD / 21 Spe",
+            "moves": [
+              "Moonblast",
+              "Draining Kiss",
+              "Calm Mind",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "nature": "Sassy",
+            "evs": {
+              "hp": 31,
+              "def": 14,
+              "spd": 13,
+              "spe": 9,
+              "atk": 8,
+              "spa": 2
+            },
+            "evsStr": "31 HP / 8 Atk / 14 Def / 2 SpA / 13 SpD / 9 Spe",
+            "moves": [
+              "Fake Out",
+              "Throat Chop",
+              "Flare Blitz",
+              "Parting Shot"
+            ]
+          },
+          {
+            "name": "Delphox",
+            "item": "Delphoxite",
+            "ability": "Blaze",
+            "nature": "Timid",
+            "evs": {
+              "hp": 9,
+              "def": 16,
+              "spa": 18,
+              "spe": 29,
+              "spd": 2
+            },
+            "evsStr": "9 HP / 16 Def / 18 SpA / 2 SpD / 29 Spe",
+            "moves": [
+              "Heat Wave",
+              "Psyshock",
+              "Nasty Plot",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Sinistcha",
+            "item": "Occa Berry",
+            "ability": "Hospitality",
+            "nature": "Calm",
+            "evs": {
+              "hp": 32,
+              "def": 11,
+              "spd": 22,
+              "spe": 3,
+              "spa": 4
+            },
+            "evsStr": "32 HP / 11 Def / 4 SpA / 22 SpD / 3 Spe",
+            "moves": [
+              "Matcha Gotcha",
+              "Rage Powder",
+              "Life Dew",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Indeedee-F",
+            "item": "Rocky Helmet",
+            "ability": "Psychic Surge",
+            "nature": "Bold",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Follow Me",
+              "Psychic",
+              "Helping Hand",
+              "Sing"
+            ]
+          },
+          {
+            "name": "Garchomp",
+            "item": "Choice Scarf",
+            "ability": "Rough Skin",
+            "nature": "Jolly",
+            "evs": {
+              "hp": 7,
+              "atk": 29,
+              "spe": 29,
+              "def": 2,
+              "spd": 2
+            },
+            "evsStr": "7 HP / 29 Atk / 2 Def / 2 SpD / 29 Spe",
+            "moves": [
+              "Earthquake",
+              "Dragon Claw",
+              "Rock Slide",
+              "Stomping Tantrum"
+            ]
+          }
+        ]
+      },
+      {
+        "place": 3,
+        "player": "Hyera",
+        "record": "10-3",
+        "team": [
+          {
+            "name": "Raichu",
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "nature": "Timid",
+            "evs": {
+              "spa": 24,
+              "spe": 32,
+              "hp": 22,
+              "def": 1,
+              "spd": 1
+            },
+            "evsStr": "22 HP / 1 Def / 24 SpA / 1 SpD / 32 Spe",
+            "moves": [
+              "Fake Out",
+              "Zap Cannon",
+              "Focus Blast",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Rillaboom",
+            "item": "Life Orb",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Fake Out",
+              "Grassy Glide",
+              "Wood Hammer",
+              "U-turn"
+            ]
+          },
+          {
+            "name": "Farigiraf",
+            "item": "Sitrus Berry",
+            "ability": "Armor Tail",
+            "nature": "Sassy",
+            "evs": {
+              "hp": 27,
+              "def": 18,
+              "spd": 16,
+              "spa": 10,
+              "spe": 6
+            },
+            "evsStr": "27 HP / 18 Def / 10 SpA / 16 SpD / 6 Spe",
+            "moves": [
+              "Psychic Noise",
+              "Helping Hand",
+              "Trick Room",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Incineroar",
+            "item": "Charcoal",
+            "ability": "Intimidate",
+            "nature": "Sassy",
+            "evs": {
+              "hp": 20,
+              "atk": 32,
+              "def": 2,
+              "spd": 2,
+              "spe": 22
+            },
+            "evsStr": "20 HP / 32 Atk / 2 Def / 2 SpD / 22 Spe",
+            "moves": [
+              "Fake Out",
+              "Flare Blitz",
+              "Throat Chop",
+              "Parting Shot"
+            ]
+          },
+          {
+            "name": "Primarina",
+            "item": "Leftovers",
+            "ability": "Liquid Voice",
+            "nature": "Modest",
+            "evs": {
+              "hp": 28,
+              "def": 18,
+              "spa": 19,
+              "spe": 5
+            },
+            "evsStr": "28 HP / 18 Def / 19 SpA / 5 Spe",
+            "moves": [
+              "Hyper Voice",
+              "Moonblast",
+              "Calm Mind",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Camerupt",
+            "item": "Cameruptite",
+            "ability": "Solid Rock",
+            "nature": "Quiet",
+            "evs": {
+              "hp": 32,
+              "def": 2,
+              "spa": 32,
+              "spd": 1
+            },
+            "evsStr": "32 HP / 2 Def / 32 SpA / 1 SpD",
+            "moves": [
+              "Heat Wave",
+              "Earth Power",
+              "Ancient Power",
+              "Protect"
+            ]
+          }
+        ]
+      },
+      {
+        "place": 4,
+        "player": "Cima93",
+        "record": "10-3",
+        "team": [
+          {
+            "name": "Volcarona",
+            "item": "Leftovers",
+            "ability": "Flame Body",
+            "nature": "Bold",
+            "evs": {
+              "hp": 32,
+              "def": 12,
+              "spe": 19,
+              "spa": 5
+            },
+            "evsStr": "32 HP / 12 Def / 5 SpA / 19 Spe",
+            "moves": [
+              "Fiery Dance",
+              "Struggle Bug",
+              "Quiver Dance",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Cobalion",
+            "item": "Grassy Seed",
+            "ability": "Justified",
+            "nature": "Impish",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Iron Head",
+              "Body Press",
+              "Iron Defense",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Rillaboom",
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Wood Hammer",
+              "Grassy Glide",
+              "Fake Out",
+              "U-turn"
+            ]
+          },
+          {
+            "name": "Raichu",
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "nature": "Timid",
+            "evs": {
+              "spa": 24,
+              "spe": 32,
+              "hp": 22,
+              "def": 1,
+              "spd": 1
+            },
+            "evsStr": "22 HP / 1 Def / 24 SpA / 1 SpD / 32 Spe",
+            "moves": [
+              "Zap Cannon",
+              "Focus Blast",
+              "Fake Out",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Incineroar",
+            "item": "Sitrus Berry",
+            "ability": "Intimidate",
+            "nature": "Sassy",
+            "evs": {
+              "hp": 31,
+              "def": 14,
+              "spd": 13,
+              "spe": 9,
+              "atk": 8,
+              "spa": 2
+            },
+            "evsStr": "31 HP / 8 Atk / 14 Def / 2 SpA / 13 SpD / 9 Spe",
+            "moves": [
+              "Flare Blitz",
+              "Throat Chop",
+              "Fake Out",
+              "Parting Shot"
+            ]
+          },
+          {
+            "name": "Ninetales-Alola",
+            "item": "Light clay",
+            "ability": "Snow Warning",
+            "nature": "Timid",
+            "evs": {
+              "hp": 5,
+              "def": 2,
+              "spa": 31,
+              "spe": 31,
+              "spd": 1,
+              "atk": 1
+            },
+            "evsStr": "5 HP / 1 Atk / 2 Def / 31 SpA / 1 SpD / 31 Spe",
+            "moves": [
+              "Blizzard",
+              "Freeze Dry",
+              "Aurora Veil",
+              "Protect"
+            ]
+          }
+        ]
+      },
+      {
+        "place": 5,
+        "player": "imstone",
+        "record": "10-2",
+        "team": [
+          {
+            "name": "Golisopod",
+            "item": "Golisopite",
+            "ability": "Emergency Exit",
+            "nature": "Adamant",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Leech Life",
+              "Iron Head",
+              "Drill Run",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Charizard",
+            "item": "Charizardite Y",
+            "ability": "Blaze",
+            "nature": "Modest",
+            "evs": {
+              "hp": 19,
+              "def": 15,
+              "spa": 17,
+              "spe": 20,
+              "spd": 1
+            },
+            "evsStr": "19 HP / 15 Def / 17 SpA / 1 SpD / 20 Spe",
+            "moves": [
+              "Heat Wave",
+              "Weather Ball",
+              "Scorching Sands",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Archaludon",
+            "item": "Assault Vest",
+            "ability": "Stamina",
+            "nature": "Bold",
+            "evs": {
+              "hp": 22,
+              "def": 3,
+              "spd": 21,
+              "spe": 15,
+              "spa": 17
+            },
+            "evsStr": "22 HP / 3 Def / 17 SpA / 21 SpD / 15 Spe",
+            "moves": [
+              "Draco Meteor",
+              "Aura Sphere",
+              "Electro Shot",
+              "Snarl"
+            ]
+          },
+          {
+            "name": "Venusaur",
+            "item": "Focus Sash",
+            "ability": "Chlorophyll",
+            "nature": "Bold",
+            "evs": {
+              "def": 3,
+              "spa": 30,
+              "spe": 31,
+              "hp": 3,
+              "spd": 5
+            },
+            "evsStr": "3 HP / 3 Def / 30 SpA / 5 SpD / 31 Spe",
+            "moves": [
+              "Sleep Powder",
+              "Leaf Storm",
+              "Sludge Bomb",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Politoed",
+            "item": "Choice Specs",
+            "ability": "Drizzle",
+            "nature": "Calm",
+            "evs": {
+              "hp": 30,
+              "def": 17,
+              "spd": 11,
+              "spe": 7,
+              "spa": 14
+            },
+            "evsStr": "30 HP / 17 Def / 14 SpA / 11 SpD / 7 Spe",
+            "moves": [
+              "Muddy Water",
+              "Weather Ball",
+              "Ice Beam",
+              "Haze"
+            ]
+          },
+          {
+            "name": "Farigiraf",
+            "item": "Sitrus Berry",
+            "ability": "Armor Tail",
+            "nature": "Sassy",
+            "evs": {
+              "hp": 27,
+              "def": 18,
+              "spd": 16,
+              "spa": 10,
+              "spe": 6
+            },
+            "evsStr": "27 HP / 18 Def / 10 SpA / 16 SpD / 6 Spe",
+            "moves": [
+              "Psychic Noise",
+              "Rain Dance",
+              "Trick Room",
+              "Protect"
+            ]
+          }
+        ]
+      },
+      {
+        "place": 6,
+        "player": "Magic_rana",
+        "record": "9-3",
+        "team": [
+          {
+            "name": "Indeedee-F",
+            "item": "Sitrus Berry",
+            "ability": "Psychic Surge",
+            "nature": "Bold",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Follow Me",
+              "Psychic",
+              "Helping Hand",
+              "Trick Room"
+            ]
+          },
+          {
+            "name": "Cobalion",
+            "item": "Psychic Seed",
+            "ability": "Justified",
+            "nature": "Impish",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Iron Defense",
+              "Body Press",
+              "Iron Head",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Gardevoir",
+            "item": "Gardevoirite",
+            "ability": "Trace",
+            "nature": "Timid",
+            "evs": {
+              "hp": 26,
+              "def": 13,
+              "spa": 22,
+              "spe": 13,
+              "spd": 4
+            },
+            "evsStr": "26 HP / 13 Def / 22 SpA / 4 SpD / 13 Spe",
+            "moves": [
+              "Hyper Voice",
+              "Expanding Force",
+              "Icy Wind",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Regidrago",
+            "item": "Dragon Fang",
+            "ability": "Dragon's Maw",
+            "nature": "Modest",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Dragon Energy",
+              "Draco Meteor",
+              "Earth Power",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Arcanine-Hisui",
+            "item": "Focus Sash",
+            "ability": "Rock Head",
+            "nature": "Jolly",
+            "evs": {
+              "hp": 1,
+              "atk": 32,
+              "def": 2,
+              "spe": 32,
+              "spd": 1
+            },
+            "evsStr": "1 HP / 32 Atk / 2 Def / 1 SpD / 32 Spe",
+            "moves": [
+              "Head Smash",
+              "Flare Blitz",
+              "Rock Slide",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Kingambit",
+            "item": "Life Orb",
+            "ability": "Defiant",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 28,
+              "atk": 27,
+              "spd": 3,
+              "spe": 10,
+              "def": 5,
+              "spa": 3
+            },
+            "evsStr": "28 HP / 27 Atk / 5 Def / 3 SpA / 3 SpD / 10 Spe",
+            "moves": [
+              "Kowtow Cleave",
+              "Sucker Punch",
+              "Iron Head",
+              "Protect"
+            ]
+          }
+        ]
+      },
+      {
+        "place": 7,
+        "player": "Blaze1214",
+        "record": "9-3",
+        "team": [
+          {
+            "name": "Basculegion",
+            "item": "Choice Scarf",
+            "ability": "Adaptability",
+            "nature": "Adamant",
+            "evs": {
+              "atk": 30,
+              "def": 5,
+              "spe": 32,
+              "hp": 2,
+              "spd": 2
+            },
+            "evsStr": "2 HP / 30 Atk / 5 Def / 2 SpD / 32 Spe",
+            "moves": [
+              "Last Respects",
+              "Aqua Jet",
+              "Flip Turn",
+              "Wave Crash"
+            ]
+          },
+          {
+            "name": "Charizard",
+            "item": "Charizardite Y",
+            "ability": "Blaze",
+            "nature": "Modest",
+            "evs": {
+              "hp": 19,
+              "def": 15,
+              "spa": 17,
+              "spe": 20,
+              "spd": 1
+            },
+            "evsStr": "19 HP / 15 Def / 17 SpA / 1 SpD / 20 Spe",
+            "moves": [
+              "Scorching Sands",
+              "Weather Ball",
+              "Heat Wave",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Whimsicott",
+            "item": "Focus Sash",
+            "ability": "Prankster",
+            "nature": "Timid",
+            "evs": {
+              "hp": 13,
+              "spa": 25,
+              "spe": 28,
+              "def": 6,
+              "spd": 5
+            },
+            "evsStr": "13 HP / 6 Def / 25 SpA / 5 SpD / 28 Spe",
+            "moves": [
+              "Moonblast",
+              "Encore",
+              "Tailwind",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Gholdengo",
+            "item": "Choice Specs",
+            "ability": "Good as Gold",
+            "nature": "Timid",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Power Gem",
+              "Shadow Ball",
+              "Make It Rain",
+              "Trick"
+            ]
+          },
+          {
+            "name": "Regidrago",
+            "item": "Life Orb",
+            "ability": "Dragon's Maw",
+            "nature": "Timid",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Dragon Energy",
+              "Earth Power",
+              "Draco Meteor",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Rillaboom",
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Fake Out",
+              "High Horsepower",
+              "Wood Hammer",
+              "Grassy Glide"
+            ]
+          }
+        ]
+      },
+      {
+        "place": 8,
+        "player": "Scarybeppe",
+        "record": "8-4",
+        "team": [
+          {
+            "name": "Palafin",
+            "item": "Mystic Water",
+            "ability": "Zero to Hero",
+            "nature": "Adamant",
+            "evs": {
+              "atk": 32,
+              "def": 2,
+              "spe": 11,
+              "hp": 29,
+              "spd": 1
+            },
+            "evsStr": "29 HP / 32 Atk / 2 Def / 1 SpD / 11 Spe",
+            "moves": [
+              "Jet Punch",
+              "Wave Crash",
+              "Bulk Up",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Raichu",
+            "item": "Raichunite Y",
+            "ability": "Lightning Rod",
+            "nature": "Timid",
+            "evs": {
+              "spa": 24,
+              "spe": 32,
+              "hp": 22,
+              "def": 1,
+              "spd": 1
+            },
+            "evsStr": "22 HP / 1 Def / 24 SpA / 1 SpD / 32 Spe",
+            "moves": [
+              "Zap Cannon",
+              "Focus Blast",
+              "Fake Out",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Rillaboom",
+            "item": "Assault Vest",
+            "ability": "Grassy Surge",
+            "nature": "Adamant",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Wood Hammer",
+              "Grassy Glide",
+              "Fake Out",
+              "High Horsepower"
+            ]
+          },
+          {
+            "name": "Kingambit",
+            "item": "Life Orb",
+            "ability": "Defiant",
+            "nature": "Adamant",
+            "evs": {
+              "hp": 28,
+              "atk": 27,
+              "spd": 3,
+              "spe": 10,
+              "def": 5,
+              "spa": 3
+            },
+            "evsStr": "28 HP / 27 Atk / 5 Def / 3 SpA / 3 SpD / 10 Spe",
+            "moves": [
+              "Kowtow Cleave",
+              "Sucker Punch",
+              "Swords Dance",
+              "Protect"
+            ]
+          },
+          {
+            "name": "Flamigo",
+            "item": "Focus Sash",
+            "ability": "Scrappy",
+            "nature": "Jolly",
+            "evs": {},
+            "evsStr": "",
+            "moves": [
+              "Close Combat",
+              "Dual Wingbeat",
+              "Wide Guard",
+              "Detect"
+            ]
+          },
+          {
+            "name": "Garchomp",
+            "item": "Garchompite Z",
+            "ability": "Levitate",
+            "nature": "Jolly",
+            "evs": {
+              "atk": 26,
+              "def": 2,
+              "spe": 27,
+              "hp": 13,
+              "spd": 3,
+              "spa": 30
+            },
+            "evsStr": "13 HP / 26 Atk / 2 Def / 30 SpA / 3 SpD / 27 Spe",
+            "moves": [
+              "Draco Meteor",
+              "Earth Power",
+              "Flamethrower",
+              "Protect"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "6a46629683fd320299bd6543",
     "name": "🍋Sitrus-Series🍋|Champions-MB|#67| $50 for 1st",
     "date": "2026-07-15",
@@ -46871,963 +47804,6 @@
               "Low Kick",
               "Stomping Tantrum",
               "Extreme Speed"
-            ]
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "6a31bb1d2d97f3b0c261811a",
-    "name": "$ Pokemon Dominicana - OPEN Champions League #2 $",
-    "date": "2026-06-28",
-    "players": 152,
-    "tier": "featured",
-    "top8": [
-      {
-        "place": 1,
-        "player": "ChefRich22",
-        "record": "10-2",
-        "team": [
-          {
-            "name": "Charizard",
-            "item": "Charizardite Y",
-            "ability": "Drought",
-            "nature": "Modest",
-            "evs": {
-              "hp": 19,
-              "def": 15,
-              "spa": 17,
-              "spe": 20,
-              "spd": 1
-            },
-            "evsStr": "19 HP / 15 Def / 17 SpA / 1 SpD / 20 Spe",
-            "moves": [
-              "Heat Wave",
-              "Weather Ball",
-              "Solar Beam",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Whimsicott",
-            "item": "Focus Sash",
-            "ability": "Prankster",
-            "nature": "Timid",
-            "evs": {
-              "hp": 13,
-              "spa": 25,
-              "spe": 28,
-              "def": 6,
-              "spd": 5
-            },
-            "evsStr": "13 HP / 6 Def / 25 SpA / 5 SpD / 28 Spe",
-            "moves": [
-              "Tailwind",
-              "Moonblast",
-              "Encore",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Basculegion",
-            "item": "Life Orb",
-            "ability": "Adaptability",
-            "nature": "Adamant",
-            "evs": {
-              "hp": 6,
-              "atk": 29,
-              "def": 8,
-              "spe": 28,
-              "spd": 3
-            },
-            "evsStr": "6 HP / 29 Atk / 8 Def / 3 SpD / 28 Spe",
-            "moves": [
-              "Wave Crash",
-              "Last Respects",
-              "Aqua Jet",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Floette-Eternal",
-            "item": "Floettite",
-            "ability": "Fairy Aura",
-            "nature": "Modest",
-            "evs": {
-              "hp": 20,
-              "def": 13,
-              "spa": 18,
-              "spe": 21,
-              "spd": 1
-            },
-            "evsStr": "20 HP / 13 Def / 18 SpA / 1 SpD / 21 Spe",
-            "moves": [
-              "Moonblast",
-              "Dazzling Gleam",
-              "Light of Ruin",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Garchomp",
-            "item": "Sitrus Berry",
-            "ability": "Rough Skin",
-            "nature": "Jolly",
-            "evs": {
-              "hp": 24,
-              "atk": 19,
-              "def": 4,
-              "spd": 3,
-              "spe": 21
-            },
-            "evsStr": "24 HP / 19 Atk / 4 Def / 3 SpD / 21 Spe",
-            "moves": [
-              "Earthquake",
-              "Rock Slide",
-              "Dragon Claw",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Kingambit",
-            "item": "Black Glasses",
-            "ability": "Defiant",
-            "nature": "Adamant",
-            "evs": {
-              "hp": 28,
-              "atk": 30,
-              "def": 3,
-              "spd": 4,
-              "spe": 9,
-              "spa": 3
-            },
-            "evsStr": "28 HP / 30 Atk / 3 Def / 3 SpA / 4 SpD / 9 Spe",
-            "moves": [
-              "Kowtow Cleave",
-              "Sucker Punch",
-              "Iron Head",
-              "Protect"
-            ]
-          }
-        ]
-      },
-      {
-        "place": 2,
-        "player": "AyoItsBenji",
-        "record": "10-2",
-        "team": [
-          {
-            "name": "Scovillain",
-            "item": "Scovillainite",
-            "ability": "Moody",
-            "nature": "Calm",
-            "evs": {
-              "hp": 32,
-              "def": 19,
-              "spd": 14,
-              "spa": 3,
-              "spe": 5
-            },
-            "evsStr": "32 HP / 19 Def / 3 SpA / 14 SpD / 5 Spe",
-            "moves": [
-              "Rage Powder",
-              "Overheat",
-              "Protect",
-              "Giga Drain"
-            ]
-          },
-          {
-            "name": "Swampert",
-            "item": "Swampertite",
-            "ability": "Damp",
-            "nature": "Adamant",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Wave Crash",
-              "High Horsepower",
-              "Protect",
-              "Ice Punch"
-            ]
-          },
-          {
-            "name": "Pelipper",
-            "item": "Sitrus Berry",
-            "ability": "Drizzle",
-            "nature": "Calm",
-            "evs": {
-              "hp": 28,
-              "def": 6,
-              "spd": 17,
-              "spa": 13,
-              "spe": 12
-            },
-            "evsStr": "28 HP / 6 Def / 13 SpA / 17 SpD / 12 Spe",
-            "moves": [
-              "Tailwind",
-              "Weather Ball",
-              "Hurricane",
-              "Wide Guard"
-            ]
-          },
-          {
-            "name": "Sneasler",
-            "item": "Focus Sash",
-            "ability": "Poison Touch",
-            "nature": "Jolly",
-            "evs": {
-              "hp": 2,
-              "atk": 32,
-              "spe": 32,
-              "def": 1,
-              "spd": 1
-            },
-            "evsStr": "2 HP / 32 Atk / 1 Def / 1 SpD / 32 Spe",
-            "moves": [
-              "Fake Out",
-              "Gunk Shot",
-              "Close Combat",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Gholdengo",
-            "item": "Life Orb",
-            "ability": "Good as Gold",
-            "nature": "Timid",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Make It Rain",
-              "Protect",
-              "Shadow Ball",
-              "Nasty Plot"
-            ]
-          },
-          {
-            "name": "Grimmsnarl",
-            "item": "Light Clay",
-            "ability": "Prankster",
-            "nature": "Careful",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Spirit Break",
-              "Light Screen",
-              "Reflect",
-              "Parting Shot"
-            ]
-          }
-        ]
-      },
-      {
-        "place": 3,
-        "player": "Snorlaxpikachu1",
-        "record": "10-1",
-        "team": [
-          {
-            "name": "Charizard",
-            "item": "Charizardite Y",
-            "ability": "Blaze",
-            "nature": "Modest",
-            "evs": {
-              "hp": 19,
-              "def": 15,
-              "spa": 17,
-              "spe": 20,
-              "spd": 1
-            },
-            "evsStr": "19 HP / 15 Def / 17 SpA / 1 SpD / 20 Spe",
-            "moves": [
-              "Weather Ball",
-              "Heat Wave",
-              "Solar Beam",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Whimsicott",
-            "item": "Focus Sash",
-            "ability": "Prankster",
-            "nature": "Timid",
-            "evs": {
-              "hp": 13,
-              "spa": 25,
-              "spe": 28,
-              "def": 6,
-              "spd": 5
-            },
-            "evsStr": "13 HP / 6 Def / 25 SpA / 5 SpD / 28 Spe",
-            "moves": [
-              "Tailwind",
-              "Moonblast",
-              "Encore",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Garchomp",
-            "item": "Life Orb",
-            "ability": "Rough Skin",
-            "nature": "Jolly",
-            "evs": {
-              "atk": 26,
-              "def": 2,
-              "spe": 27,
-              "hp": 13,
-              "spd": 3,
-              "spa": 30
-            },
-            "evsStr": "13 HP / 26 Atk / 2 Def / 30 SpA / 3 SpD / 27 Spe",
-            "moves": [
-              "Earthquake",
-              "Dragon Claw",
-              "Rock Slide",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Basculegion",
-            "item": "Mystic Water",
-            "ability": "Adaptability",
-            "nature": "Adamant",
-            "evs": {
-              "hp": 8,
-              "atk": 29,
-              "def": 11,
-              "spe": 22,
-              "spd": 6
-            },
-            "evsStr": "8 HP / 29 Atk / 11 Def / 6 SpD / 22 Spe",
-            "moves": [
-              "Wave Crash",
-              "Last Respects",
-              "Aqua Jet",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Kingambit",
-            "item": "Black Glasses",
-            "ability": "Defiant",
-            "nature": "Adamant",
-            "evs": {
-              "hp": 28,
-              "atk": 30,
-              "def": 3,
-              "spd": 4,
-              "spe": 9,
-              "spa": 3
-            },
-            "evsStr": "28 HP / 30 Atk / 3 Def / 3 SpA / 4 SpD / 9 Spe",
-            "moves": [
-              "Kowtow Cleave",
-              "Sucker Punch",
-              "Iron Head",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Floette-Eternal",
-            "item": "Floettite",
-            "ability": "Flower Veil",
-            "nature": "Modest",
-            "evs": {
-              "hp": 20,
-              "def": 13,
-              "spa": 18,
-              "spe": 21,
-              "spd": 1
-            },
-            "evsStr": "20 HP / 13 Def / 18 SpA / 1 SpD / 21 Spe",
-            "moves": [
-              "Moonblast",
-              "Dazzling Gleam",
-              "Light of Ruin",
-              "Protect"
-            ]
-          }
-        ]
-      },
-      {
-        "place": 4,
-        "player": "Andywof",
-        "record": "9-2",
-        "team": [
-          {
-            "name": "Whimsicott",
-            "item": "Focus Sash",
-            "ability": "Prankster",
-            "nature": "Timid",
-            "evs": {
-              "hp": 13,
-              "spa": 25,
-              "spe": 28,
-              "def": 6,
-              "spd": 5
-            },
-            "evsStr": "13 HP / 6 Def / 25 SpA / 5 SpD / 28 Spe",
-            "moves": [
-              "Protect",
-              "Tailwind",
-              "Moonblast",
-              "Charm"
-            ]
-          },
-          {
-            "name": "Staraptor",
-            "item": "Staraptite",
-            "ability": "Intimidate",
-            "nature": "Jolly",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Protect",
-              "Close Combat",
-              "Brave Bird",
-              "Roost"
-            ]
-          },
-          {
-            "name": "Sinistcha",
-            "item": "Sitrus Berry",
-            "ability": "Hospitality",
-            "nature": "Calm",
-            "evs": {
-              "hp": 31,
-              "def": 13,
-              "spd": 21,
-              "spe": 2,
-              "spa": 3
-            },
-            "evsStr": "31 HP / 13 Def / 3 SpA / 21 SpD / 2 Spe",
-            "moves": [
-              "Imprison",
-              "Trick Room",
-              "Matcha Gotcha",
-              "Rage Powder"
-            ]
-          },
-          {
-            "name": "Gholdengo",
-            "item": "Choice Scarf",
-            "ability": "Good as Gold",
-            "nature": "Modest",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Power Gem",
-              "Shadow Ball",
-              "Make It Rain",
-              "Dazzling Gleam"
-            ]
-          },
-          {
-            "name": "Blaziken",
-            "item": "Blazikenite",
-            "ability": "Speed Boost",
-            "nature": "Jolly",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Detect",
-              "Close Combat",
-              "Flare Blitz",
-              "Knock Off"
-            ]
-          },
-          {
-            "name": "Garchomp",
-            "item": "Life Orb",
-            "ability": "Rough Skin",
-            "nature": "Jolly",
-            "evs": {
-              "atk": 26,
-              "def": 2,
-              "spe": 27,
-              "hp": 13,
-              "spd": 3,
-              "spa": 30
-            },
-            "evsStr": "13 HP / 26 Atk / 2 Def / 30 SpA / 3 SpD / 27 Spe",
-            "moves": [
-              "Protect",
-              "Dragon Claw",
-              "Rock Slide",
-              "Earthquake"
-            ]
-          }
-        ]
-      },
-      {
-        "place": 5,
-        "player": "Inge",
-        "record": "8-2",
-        "team": [
-          {
-            "name": "Swampert",
-            "item": "Swampertite",
-            "ability": "Damp",
-            "nature": "Jolly",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Wave Crash",
-              "Earthquake",
-              "Flip Turn",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Pelipper",
-            "item": "Sitrus Berry",
-            "ability": "Drizzle",
-            "nature": "Calm",
-            "evs": {
-              "hp": 28,
-              "def": 6,
-              "spd": 17,
-              "spa": 13,
-              "spe": 12
-            },
-            "evsStr": "28 HP / 6 Def / 13 SpA / 17 SpD / 12 Spe",
-            "moves": [
-              "Hurricane",
-              "Weather Ball",
-              "Wide Guard",
-              "Tailwind"
-            ]
-          },
-          {
-            "name": "Sinistcha",
-            "item": "Kasib Berry",
-            "ability": "Hospitality",
-            "nature": "Calm",
-            "evs": {
-              "hp": 31,
-              "def": 12,
-              "spd": 21,
-              "spe": 2,
-              "spa": 8
-            },
-            "evsStr": "31 HP / 12 Def / 8 SpA / 21 SpD / 2 Spe",
-            "moves": [
-              "Matcha Gotcha",
-              "Shadow Ball",
-              "Rage Powder",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Archaludon",
-            "item": "Leftovers",
-            "ability": "Stamina",
-            "nature": "Bold",
-            "evs": {
-              "hp": 29,
-              "def": 3,
-              "spd": 23,
-              "spe": 8,
-              "spa": 9
-            },
-            "evsStr": "29 HP / 3 Def / 9 SpA / 23 SpD / 8 Spe",
-            "moves": [
-              "Electro Shot",
-              "Dragon Pulse",
-              "Flash Cannon",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Sableye",
-            "item": "Light Clay",
-            "ability": "Prankster",
-            "nature": "Sassy",
-            "evs": {
-              "hp": 32,
-              "def": 9,
-              "spd": 25,
-              "spe": 2
-            },
-            "evsStr": "32 HP / 9 Def / 25 SpD / 2 Spe",
-            "moves": [
-              "Foul Play",
-              "Light Screen",
-              "Reflect",
-              "Rain Dance"
-            ]
-          },
-          {
-            "name": "Floette-Eternal",
-            "item": "Floettite",
-            "ability": "Flower Veil",
-            "nature": "Modest",
-            "evs": {
-              "hp": 20,
-              "def": 13,
-              "spa": 18,
-              "spe": 21,
-              "spd": 1
-            },
-            "evsStr": "20 HP / 13 Def / 18 SpA / 1 SpD / 21 Spe",
-            "moves": [
-              "Moonblast",
-              "Dazzling Gleam",
-              "Calm Mind",
-              "Protect"
-            ]
-          }
-        ]
-      },
-      {
-        "place": 6,
-        "player": "walaye",
-        "record": "8-2",
-        "team": [
-          {
-            "name": "Swampert",
-            "item": "Swampertite",
-            "ability": "Damp",
-            "nature": "Adamant",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Earthquake",
-              "Wave Crash",
-              "Ice Punch",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Pelipper",
-            "item": "Sitrus Berry",
-            "ability": "Drizzle",
-            "nature": "Calm",
-            "evs": {
-              "hp": 28,
-              "def": 6,
-              "spd": 17,
-              "spa": 13,
-              "spe": 12
-            },
-            "evsStr": "28 HP / 6 Def / 13 SpA / 17 SpD / 12 Spe",
-            "moves": [
-              "Hurricane",
-              "Weather Ball",
-              "Tailwind",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Archaludon",
-            "item": "Leftovers",
-            "ability": "Stamina",
-            "nature": "Bold",
-            "evs": {
-              "hp": 29,
-              "def": 3,
-              "spd": 23,
-              "spe": 8,
-              "spa": 9
-            },
-            "evsStr": "29 HP / 3 Def / 9 SpA / 23 SpD / 8 Spe",
-            "moves": [
-              "Dragon Pulse",
-              "Flash Cannon",
-              "Electro Shot",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Grimmsnarl",
-            "item": "Light Clay",
-            "ability": "Prankster",
-            "nature": "Careful",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Spirit Break",
-              "Reflect",
-              "Light Screen",
-              "Parting Shot"
-            ]
-          },
-          {
-            "name": "Venusaur",
-            "item": "Venusaurite",
-            "ability": "Chlorophyll",
-            "nature": "Bold",
-            "evs": {
-              "hp": 29,
-              "def": 9,
-              "spa": 21,
-              "spd": 7,
-              "spe": 10
-            },
-            "evsStr": "29 HP / 9 Def / 21 SpA / 7 SpD / 10 Spe",
-            "moves": [
-              "Sludge Bomb",
-              "Giga Drain",
-              "Earth Power",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Basculegion",
-            "item": "Choice Scarf",
-            "ability": "Adaptability",
-            "nature": "Adamant",
-            "evs": {
-              "atk": 30,
-              "def": 5,
-              "spe": 32,
-              "hp": 2,
-              "spd": 2
-            },
-            "evsStr": "2 HP / 30 Atk / 5 Def / 2 SpD / 32 Spe",
-            "moves": [
-              "Wave Crash",
-              "Last Respects",
-              "Flip Turn",
-              "Aqua Jet"
-            ]
-          }
-        ]
-      },
-      {
-        "place": 7,
-        "player": "JavierJC",
-        "record": "8-2",
-        "team": [
-          {
-            "name": "Aerodactyl",
-            "item": "Aerodactylite",
-            "ability": "Unnerve",
-            "nature": "Jolly",
-            "evs": {
-              "hp": 12,
-              "atk": 23,
-              "def": 5,
-              "spe": 30,
-              "spd": 5
-            },
-            "evsStr": "12 HP / 23 Atk / 5 Def / 5 SpD / 30 Spe",
-            "moves": [
-              "Ice Fang",
-              "Rock Slide",
-              "Tailwind",
-              "Dual Wingbeat"
-            ]
-          },
-          {
-            "name": "Garchomp",
-            "item": "Life Orb",
-            "ability": "Rough Skin",
-            "nature": "Jolly",
-            "evs": {
-              "atk": 26,
-              "def": 2,
-              "spe": 27,
-              "hp": 13,
-              "spd": 3,
-              "spa": 30
-            },
-            "evsStr": "13 HP / 26 Atk / 2 Def / 30 SpA / 3 SpD / 27 Spe",
-            "moves": [
-              "Dragon Claw",
-              "Stomping Tantrum",
-              "Earthquake",
-              "Protect"
-            ]
-          },
-          {
-            "name": "Kingambit",
-            "item": "Focus Sash",
-            "ability": "Defiant",
-            "nature": "Adamant",
-            "evs": {
-              "hp": 11,
-              "atk": 32,
-              "spe": 29,
-              "def": 2,
-              "spd": 1
-            },
-            "evsStr": "11 HP / 32 Atk / 2 Def / 1 SpD / 29 Spe",
-            "moves": [
-              "Sucker Punch",
-              "Kowtow Cleave",
-              "Iron Head",
-              "Low Kick"
-            ]
-          },
-          {
-            "name": "Charizard",
-            "item": "Charizardite Y",
-            "ability": "Blaze",
-            "nature": "Modest",
-            "evs": {
-              "hp": 19,
-              "def": 15,
-              "spa": 17,
-              "spe": 20,
-              "spd": 1
-            },
-            "evsStr": "19 HP / 15 Def / 17 SpA / 1 SpD / 20 Spe",
-            "moves": [
-              "Protect",
-              "Weather Ball",
-              "Heat Wave",
-              "Solar Beam"
-            ]
-          },
-          {
-            "name": "Sylveon",
-            "item": "Fairy Feather",
-            "ability": "Pixilate",
-            "nature": "Modest",
-            "evs": {
-              "hp": 19,
-              "def": 18,
-              "spa": 23,
-              "spe": 11,
-              "spd": 1
-            },
-            "evsStr": "19 HP / 18 Def / 23 SpA / 1 SpD / 11 Spe",
-            "moves": [
-              "Protect",
-              "Hyper Voice",
-              "Hyper Beam",
-              "Quick Attack"
-            ]
-          },
-          {
-            "name": "Farigiraf",
-            "item": "Sitrus Berry",
-            "ability": "Armor Tail",
-            "nature": "Sassy",
-            "evs": {
-              "hp": 27,
-              "def": 18,
-              "spd": 16,
-              "spa": 10,
-              "spe": 6
-            },
-            "evsStr": "27 HP / 18 Def / 10 SpA / 16 SpD / 6 Spe",
-            "moves": [
-              "Trick Room",
-              "Thunderbolt",
-              "Twin Beam",
-              "Grass Knot"
-            ]
-          }
-        ]
-      },
-      {
-        "place": 8,
-        "player": "Wb_vg",
-        "record": "7-3",
-        "team": [
-          {
-            "name": "Venusaur",
-            "item": "Venusaurite",
-            "ability": "Chlorophyll",
-            "nature": "Bold",
-            "evs": {
-              "hp": 29,
-              "def": 9,
-              "spa": 21,
-              "spd": 7,
-              "spe": 10
-            },
-            "evsStr": "29 HP / 9 Def / 21 SpA / 7 SpD / 10 Spe",
-            "moves": [
-              "Protect",
-              "Sludge Bomb",
-              "Giga Drain",
-              "Earth Power"
-            ]
-          },
-          {
-            "name": "Grimmsnarl",
-            "item": "Light Clay",
-            "ability": "Prankster",
-            "nature": "Careful",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Spirit Break",
-              "Reflect",
-              "Light Screen",
-              "Parting Shot"
-            ]
-          },
-          {
-            "name": "Pelipper",
-            "item": "Sitrus Berry",
-            "ability": "Drizzle",
-            "nature": "Calm",
-            "evs": {
-              "hp": 28,
-              "def": 6,
-              "spd": 17,
-              "spa": 13,
-              "spe": 12
-            },
-            "evsStr": "28 HP / 6 Def / 13 SpA / 17 SpD / 12 Spe",
-            "moves": [
-              "Hurricane",
-              "Weather Ball",
-              "Tailwind",
-              "Wide Guard"
-            ]
-          },
-          {
-            "name": "Archaludon",
-            "item": "Leftovers",
-            "ability": "Stamina",
-            "nature": "Bold",
-            "evs": {
-              "hp": 29,
-              "def": 3,
-              "spd": 23,
-              "spe": 8,
-              "spa": 9
-            },
-            "evsStr": "29 HP / 3 Def / 9 SpA / 23 SpD / 8 Spe",
-            "moves": [
-              "Protect",
-              "Electro Shot",
-              "Dragon Pulse",
-              "Flash Cannon"
-            ]
-          },
-          {
-            "name": "Swampert",
-            "item": "Swampertite",
-            "ability": "Torrent",
-            "nature": "Adamant",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Protect",
-              "Wave Crash",
-              "Earthquake",
-              "Ice Punch"
-            ]
-          },
-          {
-            "name": "Gholdengo",
-            "item": "Choice Scarf",
-            "ability": "Good as Gold",
-            "nature": "Modest",
-            "evs": {},
-            "evsStr": "",
-            "moves": [
-              "Make It Rain",
-              "Shadow Ball",
-              "Power Gem",
-              "Trick"
             ]
           }
         ]
